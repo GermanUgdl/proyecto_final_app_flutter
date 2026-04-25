@@ -254,7 +254,7 @@ AnimatedContainer(
 
 ---
 
-### ❤️ FavoritosScreen
+###  FavoritosScreen
 **Funcionalidad principal**: Ver y gestionar frases guardadas
 
 **Características**:
@@ -268,7 +268,7 @@ AnimatedContainer(
 
 ---
 
-### 👤 PerfilScreen
+###  PerfilScreen
 **Funcionalidad principal**: Personalización del perfil de usuario
 
 **Características**:
@@ -489,7 +489,7 @@ Para preguntas o sugerencias, contacta al desarrollador.
 
 ---
 
-## 🙏 Agradecimientos
+##  Agradecimientos
 
 - API utilizada: [Official Joke API](https://official-joke-api.appspot.com/)
 - Framework: [Flutter](https://flutter.dev/)
